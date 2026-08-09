@@ -2,12 +2,13 @@
 <h3 align="center">Software Engineering Student · Backend & Web Enthusiast</h3>
 
 <p align="center">
-  Learning by building — writing code, breaking things, and figuring it out along the way.
+  Software Engineering student building real projects with Go, PHP & Laravel — currently seeking an internship opportunity to grow further.
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=zyprush18&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/zyprush18?label=Followers&style=flat&color=0e75b6" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Internship-2ea44f?style=flat" alt="Open to Internship" />
 </p>
 
 ---
@@ -36,13 +37,14 @@
 
 ### 🌱 Currently
 
-- 🔭 Building projects with **Go, PHP, and Laravel**
-- 📚 Sharpening fundamentals in **JavaScript & the DOM**
-- 💬 Open to collaborating on small web projects
+- 🎯 Preparing my portfolio for an **internship application**
+- 🔭 Building real-world projects with **Go, PHP, and Laravel**
+- 📚 Strengthening **JavaScript & DOM manipulation**
+- 🤝 Open to collaboration, internship, and junior developer opportunities
 
 ---
 
-### 📫 Connect with Me
+### 📫 Let's Connect — Open to Internship Opportunities
 
 <p align="center">
   <a href="mailto:muh.zulhaji09@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
