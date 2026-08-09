@@ -24,7 +24,7 @@
 ### 📊 GitHub Stats
 <p align="center">
   <a href="https://github.com/zyprush18">
-    <img src="https://streak-stats.demolab.com?user=zyprush18&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com?user=Zyprush18&theme=dark&hide_border=true" alt="GitHub Streak" />
   </a>
 </p>
 
